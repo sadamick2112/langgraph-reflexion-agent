@@ -12,7 +12,7 @@ class Reflection(BaseModel):
 class AnswerQuestion(BaseModel):
     """Answer the question."""
     answer: str = Field(description="~250 word detailed answer to the question.")
-    reflection: str = Field(description="Your reflection on the initial answer.")
+    reflection: Reflection = Field(description="Your reflection on the initial answer.")
     search_queries: List[str] = Field(description="1-3 search queries for researching improvements to address the critique of your current answer.")
 
 # NOTE: this is derived from AnswerQuestion so it includes the answer, reflection, and search_queries fields
